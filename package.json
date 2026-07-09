@@ -1,0 +1,41 @@
+{
+  "name": "solana-raydium-bundler",
+  "version": "1.0.0",
+  "description": "TypeScript toolkit for SPL token launches and Raydium CPMM pools with atomic Jito bundle execution, multi-wallet automation, and support for Pump.fun and BNB/PancakeSwap.",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [
+    "solana",
+    "bnb",
+    "raydium",
+    "pumpfun",
+    "pancakeswap",
+    "jito",
+    "cpmm",
+    "spl-token",
+    "trading-bot",
+    "automation",
+    "web3",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@metaplex-foundation/mpl-token-metadata": "^2.13.0",
+    "@raydium-io/raydium-sdk-v2": "^0.2.53-alpha",
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "bn.js": "^5.2.1",
+    "bs58": "^6.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.6.0"
+  }
+}

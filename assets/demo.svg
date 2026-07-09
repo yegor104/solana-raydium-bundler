@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="758" viewBox="0 0 880 758" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13">
+<rect x="0" y="0" width="880" height="758" rx="10" fill="#16161e"/>
+<rect x="0" y="0" width="880" height="40" rx="10" fill="#1a1b26"/>
+<rect x="0" y="20" width="880" height="20" fill="#1a1b26"/>
+<line x1="0" y1="40" x2="880" y2="40" stroke="#292e42"/>
+<circle cx="22" cy="20" r="6" fill="#f7768e"/><circle cx="42" cy="20" r="6" fill="#e0af68"/><circle cx="62" cy="20" r="6" fill="#9ece6a"/>
+<text x="440" y="24" text-anchor="middle" fill="#565f89" font-size="12">solana-raydium-bundler — npm start</text>
+<g xml:space="preserve">
+<text x="24" y="66" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.00s" dur="0.28s" fill="freeze"/>
+<tspan fill="#9ece6a">$ </tspan>
+<tspan fill="#c0caf5">npm start</tspan>
+</text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.22s" dur="0.28s" fill="freeze"/>
+<rect x="24" y="73" width="340" height="58" rx="6" fill="none" stroke="#7dcfff"/>
+<text x="194" y="99" text-anchor="middle" fill="#7dcfff" font-weight="bold">Solana Raydium Bundler</text>
+<text x="194" y="119" text-anchor="middle" fill="#89ddff">atomic Jito launch · freeze-gate · buy first</text>
+</g>
+<text x="24" y="159" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.44s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">Dev wallet  : </tspan>
+<tspan fill="#c0caf5">4mQ8…Tf</tspan>
+<tspan fill="#565f89">   bal </tspan>
+<tspan fill="#9ece6a">18.7420 SOL</tspan>
+</text>
+<text x="24" y="178" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.66s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">Token       : </tspan>
+<tspan fill="#c0caf5">MoonRat </tspan>
+<tspan fill="#7dcfff">($MRAT)</tspan>
+<tspan fill="#565f89">  9 dec</tspan>
+</text>
+<text x="24" y="197" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.88s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">Pool        : </tspan>
+<tspan fill="#c0caf5">6.0 SOL</tspan>
+<tspan fill="#565f89"> / </tspan>
+<tspan fill="#c0caf5">100% supply</tspan>
+<tspan fill="#565f89">  (Raydium CPMM)</tspan>
+</text>
+<text x="24" y="216" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.10s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">buyers     : </tspan>
+<tspan fill="#c0caf5">8 wallets</tspan>
+<tspan fill="#565f89"> · </tspan>
+<tspan fill="#c0caf5">0.35 SOL</tspan>
+<tspan fill="#565f89"> each</tspan>
+</text>
+<text x="24" y="235" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.32s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89"></tspan>
+</text>
+<text x="24" y="254" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.54s" dur="0.28s" fill="freeze"/>
+<tspan fill="#e0af68">⚠  DEMO mode — simulated · full engine → </tspan>
+<tspan fill="#7dcfff">@crypto_coruption</tspan>
+</text>
+<text x="24" y="273" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.76s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89"></tspan>
+</text>
+<text x="24" y="292" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.98s" dur="0.28s" fill="freeze"/>
+<tspan fill="#7aa2f7">▸ 1/5  Create token</tspan>
+</text>
+<text x="24" y="311" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.20s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">   ↑ image + metadata → IPFS</tspan>
+<tspan fill="#9ece6a">   ✓</tspan>
+</text>
+<text x="24" y="330" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.42s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">   ✎ Metaplex metadata written</tspan>
+<tspan fill="#9ece6a">   ✓</tspan>
+</text>
+<text x="24" y="349" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.64s" dur="0.28s" fill="freeze"/>
+<tspan fill="#bb9af7">   🔒 revoke mint authority — fixed supply</tspan>
+<tspan fill="#9ece6a">   ✓</tspan>
+</text>
+<text x="24" y="368" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.86s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">   mint </tspan>
+<tspan fill="#c0caf5">8Krp…9x</tspan>
+</text>
+<text x="24" y="387" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.08s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89"></tspan>
+</text>
+<text x="24" y="406" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.30s" dur="0.28s" fill="freeze"/>
+<tspan fill="#7aa2f7">▸ 2/5  Jito bundle #1 — open pool + freeze-gate</tspan>
+</text>
+<text x="24" y="425" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.52s" dur="0.28s" fill="freeze"/>
+<tspan fill="#c0caf5">   + create CPMM pool  6.0 SOL / 100%</tspan>
+<tspan fill="#9ece6a">   ✓</tspan>
+</text>
+<text x="24" y="444" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.74s" dur="0.28s" fill="freeze"/>
+<tspan fill="#89ddff">   🧊 freeze token vault — public trading GATED</tspan>
+</text>
+<text x="24" y="463" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.96s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89">   ⛓ 2 ix landed atomically · tip 0.0010 SOL · sig 3nZ…q7</tspan>
+</text>
+<text x="24" y="482" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.18s" dur="0.28s" fill="freeze"/>
+<tspan fill="#9ece6a">   ✓ pool live but LOCKED — nobody trades before you</tspan>
+</text>
+<text x="24" y="501" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.40s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89"></tspan>
+</text>
+<text x="24" y="520" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.62s" dur="0.28s" fill="freeze"/>
+<tspan fill="#7aa2f7">▸ 3/5  Jito bundle #2 — thaw + revoke freeze + buy</tspan>
+</text>
+<text x="24" y="539" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.84s" dur="0.28s" fill="freeze"/>
+<tspan fill="#bb9af7">   🔥 thaw vault + revoke freeze authority</tspan>
+<tspan fill="#9ece6a">   ✓</tspan>
+</text>
+<text x="24" y="558" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5.06s" dur="0.28s" fill="freeze"/>
+<tspan fill="#c0caf5">   BUY 0.34 SOL  buyer 9xK2…  </tspan>
+<tspan fill="#9ece6a">✓</tspan>
+<tspan fill="#c0caf5">   BUY 0.37 SOL  buyer A1f9…  </tspan>
+<tspan fill="#9ece6a">✓</tspan>
+</text>
+<text x="24" y="577" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5.28s" dur="0.28s" fill="freeze"/>
+<tspan fill="#c0caf5">   BUY 0.35 SOL  buyer C3dK…  </tspan>
+<tspan fill="#9ece6a">✓</tspan>
+<tspan fill="#c0caf5">   BUY 0.33 SOL  buyer Bz7C…  </tspan>
+<tspan fill="#9ece6a">✓</tspan>
+</text>
+<text x="24" y="596" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5.50s" dur="0.28s" fill="freeze"/>
+<tspan fill="#c0caf5">   BUY 0.36 SOL  buyer Vn6…   </tspan>
+<tspan fill="#9ece6a">✓</tspan>
+<tspan fill="#565f89">   +3 more  </tspan>
+<tspan fill="#9ece6a">✓✓✓</tspan>
+</text>
+<text x="24" y="615" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5.72s" dur="0.28s" fill="freeze"/>
+<tspan fill="#7dcfff">   ⛓ 10 ix landed in ONE block — ordered exec</tspan>
+</text>
+<text x="24" y="634" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5.94s" dur="0.28s" fill="freeze"/>
+<tspan fill="#9ece6a">   ✓ buyers filled 2.79 SOL at the cheapest entry</tspan>
+</text>
+<text x="24" y="653" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="6.16s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89"></tspan>
+</text>
+<text x="24" y="672" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="6.38s" dur="0.28s" fill="freeze"/>
+<tspan fill="#7aa2f7">▸ 4/5  Trust bundle — LP burn</tspan>
+</text>
+<text x="24" y="691" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="6.60s" dur="0.28s" fill="freeze"/>
+<tspan fill="#f7768e">   🔥 burn 100% LP — liquidity locked forever</tspan>
+<tspan fill="#565f89">   ✓ sig Kd9…mP</tspan>
+</text>
+<text x="24" y="710" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="6.82s" dur="0.28s" fill="freeze"/>
+<tspan fill="#565f89"></tspan>
+</text>
+<text x="24" y="729" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="7.04s" dur="0.28s" fill="freeze"/>
+<tspan fill="#9ece6a">✓ LAUNCH COMPLETE  </tspan>
+<tspan fill="#565f89">·  pool live · LP burned · mint+freeze revoked </tspan>
+<tspan fill="#9ece6a"></tspan>
+<tspan fill="#9ece6a">▊<animate attributeName="opacity" values="1;0;1" dur="1.06s" repeatCount="indefinite"/></tspan>
+</text>
+</g></svg>
